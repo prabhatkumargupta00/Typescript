@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build/Distribution
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# IDE/Editor
+.vscode/
+
+# Logs
+*.log
+
